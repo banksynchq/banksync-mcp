@@ -1,5 +1,15 @@
 # Changelog
 
+## [v1.0.5] — 2026-12-28
+
+- Fix the Python bridge: it crashed at start with mcp 2.x and on the first message with 1.x
+- Publish bundle as `banksync-mcp.mcpb` on the rolling `latest` release
+- Resolve `latest` target SHA from HEAD after tag checkout
+- Skip publish workflows when triggered by `latest` rolling release
+- Auto-publish .mcpb bundle to versioned + rolling `latest` release
+- Add icon to MCPB manifest for Claude Desktop branding
+- Update CHANGELOG.md for v1.0.4
+
 ## [v1.0.4] — 2026-04-14
 
 - Replace mcp-remote with direct MCP SDK stdio↔HTTP bridge
